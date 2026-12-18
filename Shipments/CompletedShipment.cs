@@ -1,0 +1,27 @@
+﻿using AssignmentS004OOP.Delivery;
+
+namespace AssignmentS004OOP.Shipments
+{
+    internal sealed class CompletedShipment : Shipment
+    {
+        public CompletedShipment()
+        {
+        }
+
+        public CompletedShipment(string trackingCode, string description, decimal weight, decimal deliveryFee, DeliveryAddress destination) : base(trackingCode, description, weight, deliveryFee, destination)
+        {
+        }
+
+        public override decimal EstimatedCost => this.DeliveryFee + (this.Weight * 5);
+
+        public override void PrintShipment()
+        {
+            Console.WriteLine($"TrackingCode: {this.TrackingCode}");
+            Console.WriteLine($"Description: {this.Description}");
+            Console.WriteLine($"Weight: {this.Weight}");
+            Console.WriteLine($"Delivery Fee: {this.DeliveryFee}");
+            Console.WriteLine($"Destination: {this.Destination.GetFullAddress()}");
+            Console.WriteLine($"Estimated Cost: {this.EstimatedCost}");
+        }
+    }
+}
