@@ -142,10 +142,11 @@ namespace AssignmentS004OOP.Shipments
             }
         }
 
-        internal object GetTrackingStatus()
-        {
-            throw new NotImplementedException();
-        }
+        //internal object GetTrackingStatus()
+        //{
+        //    throw new NotImplementedException();
+        //}
+        public abstract string GetTrackingStatus();
 
         public abstract Shipment CopyShipment();
         public abstract Shipment ShallowCopy();

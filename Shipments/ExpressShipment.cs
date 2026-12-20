@@ -40,9 +40,14 @@ namespace AssignmentS004OOP.Shipments
             Console.WriteLine($"Extra Fee: {this.ExtraFee}");
         }
 
-        public string GetTrackingStatus()
+        //public string GetTrackingStatus()
+        //{
+        //    return $"Shipment {TrackingCode} Out for Delivery";
+        //}
+
+        public override string GetTrackingStatus()
         {
-            return $"Shipment {TrackingCode} Out for Delivery";
+            return "Out For Delivery";
         }
 
         public decimal CalculateInsurance()

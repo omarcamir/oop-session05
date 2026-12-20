@@ -1,4 +1,5 @@
 ﻿using AssignmentOOP005.Delivery;
+using AssignmentOOP005.Shipments.Extension;
 using AssignmentS004OOP.Delivery;
 using AssignmentS004OOP.Shipments;
 
@@ -258,6 +259,17 @@ namespace AssignmentOOP005
 
 
             DeliveryUtilities.PrintSystemTitle();
+
+
+            Console.WriteLine("========================");
+            Console.WriteLine("\n8 Extension Methods\r\n");
+
+
+            Console.WriteLine(shipment1.GetSummary());
+
+            Console.WriteLine($"Shipment 1 Is Delivered: {shipment1.IsDelivered()}");
+            Console.WriteLine($"Shipment 2 Is Delivered: {shipment2.IsDelivered()}");
+
 
 
         }

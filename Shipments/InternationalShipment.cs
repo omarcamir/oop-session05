@@ -69,9 +69,14 @@ namespace AssignmentS004OOP.Shipments
 
         }
 
-        public string GetTrackingStatus()
+        //public string GetTrackingStatus()
+        //{
+        //    return $"Shipment {TrackingCode} has been Delivered.";
+        //}
+
+        public override string GetTrackingStatus()
         {
-            return $"Shipment {TrackingCode} has been Delivered.";
+            return "Delivered";
         }
 
         public decimal CalculateInsurance()

@@ -12,9 +12,13 @@ namespace AssignmentS004OOP.Shipments
         }
         public override decimal EstimatedCost => this.DeliveryFee + (this.Weight * 5);
 
-        public string GetTrackingStatus()
+        //public string GetTrackingStatus()
+        //{
+        //    return $"Shipment {TrackingCode} is Ready.";
+        //}
+        public override string GetTrackingStatus()
         {
-            return $"Shipment {TrackingCode} is Ready.";
+            return "In Transit";
         }
 
         public override void PrintShipment()
