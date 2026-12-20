@@ -2,9 +2,9 @@
 
 namespace AssignmentS004OOP.Shipments
 {
-    internal abstract class Shipment
+    internal abstract partial class Shipment
     {
-        private string trackingCode;
+
         private string description;
         private decimal weight;
         private decimal deliveryFee;
@@ -13,21 +13,6 @@ namespace AssignmentS004OOP.Shipments
 
         public static int TotalShipmentsCreated = 0;
 
-        public string TrackingCode
-        {
-            get
-            {
-                return this.trackingCode;
-            }
-
-            private set
-            {
-                if (!string.IsNullOrWhiteSpace(value))
-                {
-                    this.trackingCode = value;
-                }
-            }
-        }
         public string Description
         {
             get
@@ -146,7 +131,7 @@ namespace AssignmentS004OOP.Shipments
         //{
         //    throw new NotImplementedException();
         //}
-        public abstract string GetTrackingStatus();
+
 
         public abstract Shipment CopyShipment();
         public abstract Shipment ShallowCopy();
