@@ -67,6 +67,42 @@
             //----------------------
 
 
+            //==========================================================================================
+
+            //Q3 Static Members
+
+            //a) What is a static field, and how is it different from an instance field ?
+            //Answer:
+            //  static field: is one copy shared for all object, you create it once then it exist for the lifetime of the app.
+            //  instance field: every object has its own copy, you create it for each object,and it's exist for the lifetime of object.
+            //----------------------
+
+
+            //b) What is a static method? Can a static method directly access instance members?
+            //Answer:
+            // static method is a member belongs the the class itself not the object
+            // it cannot access instance members directly 
+            //----------------------
+
+
+            //c) What is a static constructor, and when is it executed ?
+            //Answer:
+            // it's the constructor which we can't call it manually and it doesn't have access modifier or parameters
+            // it runs automatically before any static member work.
+            // it's used for only one time.
+            // it's unique we can't create overloading.
+            //----------------------
+
+
+            //d) What is a static class? Can you create an object from a static class?
+            //Answer:
+            // static class is a class all it members are static members
+            // No we can't create an object from a static class
+            //----------------------
+
+
+
+
 
 
 
