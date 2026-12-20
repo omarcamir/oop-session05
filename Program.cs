@@ -125,6 +125,32 @@
             //  
             //----------------------
 
+            //==========================================================================================
+
+            //Q5 Partial Classes and Partial Methods
+
+            //  a) What is a Partial Class?
+            //Answer:
+            //  it's a class seprated into different parts (different files).
+            //  
+            //----------------------
+            //  b) Why would a developer split one class into multiple files?
+            //Answer:
+            // to allow the team members to work on the same class without conflicts
+            // 
+            //----------------------
+            //  c) What is a Partial Method?
+            //Answer:
+            //  it's a method that its declaration can be in a part of a class and its implemetation in another part.
+            //  
+            //----------------------
+            //  d) What happens if a declared partial method has no implementation?
+            //Answer:
+            // it's okay the app runs normally because it's declaration and calls are removed by the compiler
+            //  
+            //----------------------
+
+
 
 
 
