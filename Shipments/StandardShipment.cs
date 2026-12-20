@@ -43,5 +43,10 @@ namespace AssignmentS004OOP.Shipments
         {
             return (StandardShipment)MemberwiseClone();
         }
+        public override StandardShipment DeepCopy()
+        {
+            DeliveryAddress address = new DeliveryAddress(this.Destination.City, this.Destination.Street, this.Destination.BuildingNumber);
+            return new StandardShipment(this.TrackingCode, this.Description, this.Weight, this.DeliveryFee, address);
+        }
     }
 }

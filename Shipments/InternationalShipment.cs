@@ -88,5 +88,10 @@ namespace AssignmentS004OOP.Shipments
         {
             return (InternationalShipment)MemberwiseClone();
         }
+        public override InternationalShipment DeepCopy()
+        {
+            DeliveryAddress address = new DeliveryAddress(this.Destination.City, this.Destination.Street, this.Destination.BuildingNumber);
+            return new InternationalShipment(this.TrackingCode, this.Description, this.Weight, this.DeliveryFee, address, this.DestinationCountry, this.CustomsFee);
+        }
     }
 }

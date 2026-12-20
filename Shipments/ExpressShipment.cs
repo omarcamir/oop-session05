@@ -59,5 +59,10 @@ namespace AssignmentS004OOP.Shipments
         {
             return (ExpressShipment)MemberwiseClone();
         }
+        public override ExpressShipment DeepCopy()
+        {
+            DeliveryAddress address = new DeliveryAddress(this.Destination.City, this.Destination.Street, this.Destination.BuildingNumber);
+            return new ExpressShipment(this.TrackingCode, this.Description, this.Weight, this.DeliveryFee, address, this.ExtraFee);
+        }
     }
 }

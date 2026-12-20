@@ -203,9 +203,26 @@ namespace AssignmentOOP005
 
             // both are updated
 
+            Console.WriteLine("========================");
+            Console.WriteLine("\n 3 Deep Copy");
 
+            Shipment sh1 = new StandardShipment(
+                    "SH001",
+                    "Electronics",
+                    3,
+                    50,
+                    new DeliveryAddress("Cairo", "26july st", 23)
+                );
 
+            Shipment sh2 = sh1.DeepCopy();
 
+            Console.WriteLine($"ref sh1 == ref sh2?  {ReferenceEquals(sh1, sh2)}");
+            Console.WriteLine($"ref Destination sh1 == ref Destination sh2? {ReferenceEquals(sh1.Destination, sh2.Destination)}");
+
+            sh2.Destination.City = "Giza";
+
+            Console.WriteLine(sh1.Destination.City);
+            Console.WriteLine(sh2.Destination.City);
 
 
 
