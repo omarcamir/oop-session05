@@ -100,6 +100,38 @@
             // No we can't create an object from a static class
             //----------------------
 
+            //==========================================================================================
+
+            //Q4 Extension Methods
+
+            //  a) What is an Extension Method?
+            //Answer:
+            //  it means adding method to the classes or types which I have no access to edit it
+            //  
+            //----------------------
+            // b) What keyword must be used in the first parameter of an extension method?
+            //Answer:
+            //  this
+            //  
+            //----------------------
+            // c) Where must an extension method be declared?
+            //Answer:
+            //  inside a static class, and also to be static method
+            //  
+            //----------------------
+            // d) Can an extension method access private members of the class it extends?
+            //Answer:
+            //  no the extension method accesses public members only not private or protected
+            //  
+            //----------------------
+
+
+
+
+
+
+
+
 
 
 
