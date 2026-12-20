@@ -235,9 +235,10 @@ namespace AssignmentOOP005
 
             Console.WriteLine($"TotalShipmentsCreated : {Shipment.TotalShipmentsCreated}");
 
+            Console.WriteLine("========================");
+            Console.WriteLine("\n 5 Static Constructor");
 
-
-
+            //Shipment System Initialized
 
 
 

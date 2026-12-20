@@ -81,6 +81,11 @@ namespace AssignmentS004OOP.Shipments
         //public virtual decimal EstimatedCost => this.deliveryFee + (this.weight * 5);
         public abstract decimal EstimatedCost { get; }
 
+        static Shipment()
+        {
+            TotalShipmentsCreated = 0;
+            Console.WriteLine("Shipment System Initialized");
+        }
 
         public Shipment(string trackingCode, string description, decimal weight, decimal deliveryFee, DeliveryAddress destination)
         {
