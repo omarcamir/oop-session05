@@ -150,6 +150,11 @@ namespace AssignmentS004OOP.Shipments
         public abstract Shipment CopyShipment();
         public abstract Shipment ShallowCopy();
         public abstract Shipment DeepCopy();
+
+        public static int GetTotalShipmentsCreated()
+        {
+            return TotalShipmentsCreated;
+        }
     }
 
 
