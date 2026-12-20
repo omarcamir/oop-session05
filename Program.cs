@@ -206,6 +206,7 @@ namespace AssignmentOOP005
             Console.WriteLine("========================");
             Console.WriteLine("\n 3 Deep Copy");
 
+
             Shipment sh1 = new StandardShipment(
                     "SH001",
                     "Electronics",
@@ -224,12 +225,15 @@ namespace AssignmentOOP005
             Console.WriteLine(sh1.Destination.City);
             Console.WriteLine(sh2.Destination.City);
 
+            Console.WriteLine("========================");
+            Console.WriteLine("\n 4 Static Field");
+
+            Shipment s1 = new StandardShipment("trk123", "Desc", 40, 56.6m, new DeliveryAddress("Cairo", "26july st", 23));
+            Shipment s2 = new ExpressShipment("trk123", "Desc", 40, 56.6m, new DeliveryAddress("Cairo", "26july st", 23), 45m);
+            Shipment s3 = new InternationalShipment("trk123", "Desc", 40, 56.6m, new DeliveryAddress("Cairo", "26july st", 23), "test", 34m);
 
 
-
-
-
-
+            Console.WriteLine($"TotalShipmentsCreated : {Shipment.TotalShipmentsCreated}");
 
 
 

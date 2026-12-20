@@ -11,6 +11,8 @@ namespace AssignmentS004OOP.Shipments
 
         public DeliveryAddress Destination { get; set; }
 
+        public static int TotalShipmentsCreated = 0;
+
         public string TrackingCode
         {
             get
@@ -87,6 +89,7 @@ namespace AssignmentS004OOP.Shipments
             this.Weight = weight;
             this.DeliveryFee = deliveryFee;
             this.Destination = destination;
+            TotalShipmentsCreated++;
 
         }
 
