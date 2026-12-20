@@ -1,4 +1,5 @@
-﻿using AssignmentS004OOP.Delivery;
+﻿using AssignmentOOP005.Delivery;
+using AssignmentS004OOP.Delivery;
 using AssignmentS004OOP.Shipments;
 
 namespace AssignmentOOP005
@@ -248,6 +249,15 @@ namespace AssignmentOOP005
             Console.WriteLine($"Total Shipments Created: {Shipment.TotalShipmentsCreated}");
 
 
+            Console.WriteLine("========================");
+            Console.WriteLine("\n 7 Static Class");
+
+            //DeliveryUtilities.PrintSeparator();
+            //DeliveryUtilities.PrintSystemTitle();
+            //DeliveryUtilities.PrintSeparator();
+
+
+            DeliveryUtilities.PrintSystemTitle();
 
 
         }
