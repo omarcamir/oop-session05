@@ -83,5 +83,10 @@ namespace AssignmentS004OOP.Shipments
         {
             return new InternationalShipment(this.TrackingCode, this.Description, this.Weight, this.DeliveryFee, this.Destination, this.DestinationCountry, this.CustomsFee);
         }
+
+        public override InternationalShipment ShallowCopy()
+        {
+            return (InternationalShipment)MemberwiseClone();
+        }
     }
 }

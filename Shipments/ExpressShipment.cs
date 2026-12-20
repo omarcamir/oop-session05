@@ -54,5 +54,10 @@ namespace AssignmentS004OOP.Shipments
         {
             return new ExpressShipment(this.TrackingCode, this.Description, this.Weight, this.DeliveryFee, this.Destination, this.ExtraFee);
         }
+
+        public override ExpressShipment ShallowCopy()
+        {
+            return (ExpressShipment)MemberwiseClone();
+        }
     }
 }

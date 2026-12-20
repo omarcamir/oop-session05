@@ -172,6 +172,40 @@ namespace AssignmentOOP005
 
 
             Console.WriteLine("========================");
+            Console.WriteLine("\n 2 Shallow Copy");
+
+            Shipment shipmentA = new StandardShipment("trk123", "Desc", 40, 56.6m, new DeliveryAddress("Cairo", "26july st", 23));
+
+            Shipment shipmentB = shipmentA;
+            Shipment shipmentC = shipmentA.ShallowCopy();
+
+
+            Console.WriteLine($"shpA hash code: {shipmentA.GetHashCode()}"); //28672654
+            Console.WriteLine($"shpB hash code: {shipmentB.GetHashCode()}"); //28672654
+            Console.WriteLine($"shpC hash code: {shipmentC.GetHashCode()}"); //37200188
+
+            Console.WriteLine("==================");
+
+            Console.WriteLine($"DeliveryAddress (shpA) hash code: {shipmentA.Destination.GetHashCode()}"); //13840400
+            Console.WriteLine($"DeliveryAddress (shpB) hash code: {shipmentB.Destination.GetHashCode()}"); //13840400
+            Console.WriteLine($"DeliveryAddress (shpC) hash code: {shipmentC.Destination.GetHashCode()}"); //13840400
+
+            Console.WriteLine("==================");
+
+            shipmentC.Destination.City = "Giza";
+            shipmentC.Destination.Street = "Faisal";
+            shipmentC.Destination.BuildingNumber = 300;
+
+            Console.WriteLine($"DeliveryAddress (shpA) hash code: {shipmentA.Destination.GetFullAddress()}");
+            //DeliveryAddress(shpA) hash code: City: Giza, Street: Faisal, Building Number: 300
+            Console.WriteLine($"Update DeliveryAddress (shpC) hash code: {shipmentC.Destination.GetFullAddress()}");
+            //Update DeliveryAddress(shpC) hash code: City: Giza, Street: Faisal, Building Number: 300
+
+            // both are updated
+
+
+
+
 
 
 

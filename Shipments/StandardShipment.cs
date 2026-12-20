@@ -39,5 +39,9 @@ namespace AssignmentS004OOP.Shipments
         {
             return new StandardShipment(this.TrackingCode, this.Description, this.Weight, this.DeliveryFee, this.Destination);
         }
+        public override StandardShipment ShallowCopy()
+        {
+            return (StandardShipment)MemberwiseClone();
+        }
     }
 }
