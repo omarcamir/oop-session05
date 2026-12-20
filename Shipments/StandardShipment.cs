@@ -34,5 +34,10 @@ namespace AssignmentS004OOP.Shipments
         {
             return EstimatedCost * 0.05m;
         }
+
+        public override StandardShipment CopyShipment()
+        {
+            return new StandardShipment(this.TrackingCode, this.Description, this.Weight, this.DeliveryFee, this.Destination);
+        }
     }
 }

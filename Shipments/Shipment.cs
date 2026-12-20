@@ -138,6 +138,8 @@ namespace AssignmentS004OOP.Shipments
         {
             throw new NotImplementedException();
         }
+
+        public abstract Shipment CopyShipment();
     }
 
 

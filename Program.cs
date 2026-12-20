@@ -1,4 +1,7 @@
-﻿namespace AssignmentOOP005
+﻿using AssignmentS004OOP.Delivery;
+using AssignmentS004OOP.Shipments;
+
+namespace AssignmentOOP005
 {
     internal class Program
     {
@@ -149,6 +152,29 @@
             // it's okay the app runs normally because it's declaration and calls are removed by the compiler
             //  
             //----------------------
+
+            Console.WriteLine("\n Part 02 : Practical Questions");
+
+
+
+            //1 Object Copying
+            Console.WriteLine("\n 1 Object Copying");
+
+            Shipment shipment1 = new StandardShipment("trk123", "Desc", 40, 56.6m, new DeliveryAddress("Cairo", "26july st", 23));
+
+            Shipment shipment2 = shipment1;
+            Shipment shipment3 = shipment1.CopyShipment();
+
+
+            Console.WriteLine($"shp1 hash code: {shipment1.GetHashCode()}"); //12479570
+            Console.WriteLine($"shp2 hash code: {shipment2.GetHashCode()}"); //12479570
+            Console.WriteLine($"shp3 hash code: {shipment3.GetHashCode()}"); //28016690
+
+
+            Console.WriteLine("========================");
+
+
+
 
 
 

@@ -23,5 +23,10 @@ namespace AssignmentS004OOP.Shipments
             Console.WriteLine($"Destination: {this.Destination.GetFullAddress()}");
             Console.WriteLine($"Estimated Cost: {this.EstimatedCost}");
         }
+
+        public override CompletedShipment CopyShipment()
+        {
+            return new CompletedShipment(this.TrackingCode, this.Description, this.Weight, this.DeliveryFee, this.Destination);
+        }
     }
 }

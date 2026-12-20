@@ -78,5 +78,10 @@ namespace AssignmentS004OOP.Shipments
         {
             return EstimatedCost * 0.12m;
         }
+
+        public override InternationalShipment CopyShipment()
+        {
+            return new InternationalShipment(this.TrackingCode, this.Description, this.Weight, this.DeliveryFee, this.Destination, this.DestinationCountry, this.CustomsFee);
+        }
     }
 }
