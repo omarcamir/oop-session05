@@ -272,6 +272,19 @@ namespace AssignmentOOP005
 
 
 
+            Console.WriteLine("========================");
+            Console.WriteLine("\n9 Partial Method\r\n");
+
+            Shipment shipmentX = new StandardShipment(
+                "SH001",
+                "Electronics",
+                3,
+                50,
+                new DeliveryAddress("Cairo", "26 July", 23)
+            );
+
+            shipmentX.UpdateTrackingStatus("Out For Delivery");
+
         }
     }
 }

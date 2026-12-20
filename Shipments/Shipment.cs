@@ -141,6 +141,16 @@ namespace AssignmentS004OOP.Shipments
         {
             return TotalShipmentsCreated;
         }
+
+
+        partial void OnTrackingStatusChanged(string newStatus)
+        {
+            Console.WriteLine($"Tracking status changed to: {newStatus}");
+        }
+
+
+
+
     }
 
 
